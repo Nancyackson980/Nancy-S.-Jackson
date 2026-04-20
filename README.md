@@ -7,7 +7,7 @@ We are pleased to inform you that your recent transaction has been successfully 
 DESCRIPTION:-
 Invoice ID:  69237574272
 Service: Norton LifeLock Security
-Amount: $449.99
+Amount: $459.99
 Payment Method: PayPal
 Helpline No: +1【833】 436【8462】
 ********************************************************************
